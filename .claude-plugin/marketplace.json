@@ -1,0 +1,7 @@
+{
+  "name": "yad-theme-starfields",
+  "owner": { "name": "Yad-Tazheh" },
+  "plugins": [
+    { "name": "yad-theme-starfields", "source": "./", "description": "Deep-space starfield look for the Claude desktop app, with cyan and violet shades" }
+  ]
+}
